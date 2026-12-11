@@ -1,4 +1,4 @@
-Hi there 👋
+
 
 # 💫 About Me:
 🔭 I’m currently working on AI-powered applications, Edge AI, computer vision, and intelligent automation projects.<br>👯 I’m looking to collaborate on AI/ML, Generative AI, AI Agents, Robotics, and IoT projects.<br>🤝 I’m looking for help with Building real-world AI systems, robotics, embedded systems, and scalable AI architectures.<br>🌱 I’m currently learning Python, SQL, Deep Learning, LLMs, RAG, MCP, Agentic AI, and Robotics.<br>💬 Ask me about Artificial Intelligence, Machine Learning, Computer Vision, Edge AI, and emerging technologies.<br>⚡ Fun fact Fascinated by the universe, engineering, and the idea of turning science-fiction concepts into reality.
